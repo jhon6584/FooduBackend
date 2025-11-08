@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{041C77E2-61AF-4369-978A-07B9832C08DA}|API\\API.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\api\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{041C77E2-61AF-4369-978A-07B9832C08DA}|API\\API.csproj|solutionrelative:api\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66300742-65BD-4295-BAB3-A9EB7F69A5BA}|BLL\\BLL.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\bll\\servicios\\interfaces\\iclienteservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66300742-65BD-4295-BAB3-A9EB7F69A5BA}|BLL\\BLL.csproj|solutionrelative:bll\\servicios\\interfaces\\iclienteservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D380959-8FC3-42F6-B8AB-02A93019F813}|Models\\Models.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\models\\dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D380959-8FC3-42F6-B8AB-02A93019F813}|Models\\Models.csproj|solutionrelative:models\\dtos\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66300742-65BD-4295-BAB3-A9EB7F69A5BA}|BLL\\BLL.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\bll\\servicios\\clienteservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66300742-65BD-4295-BAB3-A9EB7F69A5BA}|BLL\\BLL.csproj|solutionrelative:bll\\servicios\\clienteservicio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D380959-8FC3-42F6-B8AB-02A93019F813}|Models\\Models.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\models\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D380959-8FC3-42F6-B8AB-02A93019F813}|Models\\Models.csproj|solutionrelative:models\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{041C77E2-61AF-4369-978A-07B9832C08DA}|API\\API.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\api\\extensiones\\servicioidentidadextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{041C77E2-61AF-4369-978A-07B9832C08DA}|API\\API.csproj|solutionrelative:api\\extensiones\\servicioidentidadextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D380959-8FC3-42F6-B8AB-02A93019F813}|Models\\Models.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\models\\entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D380959-8FC3-42F6-B8AB-02A93019F813}|Models\\Models.csproj|solutionrelative:models\\entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\data\\repositorio\\clienterepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|solutionrelative:data\\repositorio\\clienterepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7D380959-8FC3-42F6-B8AB-02A93019F813}|Models\\Models.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\models\\entidades\\pedidodomiciliario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D380959-8FC3-42F6-B8AB-02A93019F813}|Models\\Models.csproj|solutionrelative:models\\entidades\\pedidodomiciliario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\data\\repositorio\\repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|solutionrelative:data\\repositorio\\repositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE0B4964-3F0F-4EB2-BC6D-543280998C93}|Utilidades\\Utilidades.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\utilidades\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE0B4964-3F0F-4EB2-BC6D-543280998C93}|Utilidades\\Utilidades.csproj|solutionrelative:utilidades\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{041C77E2-61AF-4369-978A-07B9832C08DA}|API\\API.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\api\\extensiones\\servicioaplicacionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{041C77E2-61AF-4369-978A-07B9832C08DA}|API\\API.csproj|solutionrelative:api\\extensiones\\servicioaplicacionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\data\\interfaces\\irepositorio\\irepositoriogenerico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|solutionrelative:data\\interfaces\\irepositorio\\irepositoriogenerico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\data\\repositorio\\unidadtrabajo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|solutionrelative:data\\repositorio\\unidadtrabajo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\data\\interfaces\\irepositorio\\iunidadtrabajo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|solutionrelative:data\\interfaces\\irepositorio\\iunidadtrabajo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|c:\\users\\desar\\onedrive\\documents\\repositorio\\proyecto foodu\\foodubackend\\fooduappbackend\\data\\interfaces\\irepositorio\\iclienterepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC5C642E-0720-4584-B4EE-FFBA9DFC0598}|Data\\Data.csproj|solutionrelative:data\\interfaces\\irepositorio\\iclienterepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienteServicio.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\BLL\\Servicios\\ClienteServicio.cs",
+              "RelativeDocumentMoniker": "BLL\\Servicios\\ClienteServicio.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\BLL\\Servicios\\ClienteServicio.cs",
+              "RelativeToolTip": "BLL\\Servicios\\ClienteServicio.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAADwv3YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:34:58.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClienteDto.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Models\\DTOs\\ClienteDto.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\ClienteDto.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Models\\DTOs\\ClienteDto.cs",
+              "RelativeToolTip": "Models\\DTOs\\ClienteDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:15:18.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\API\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\API\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "API\\Controllers\\ClienteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:13:37.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IClienteServicio.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\BLL\\Servicios\\Interfaces\\IClienteServicio.cs",
+              "RelativeDocumentMoniker": "BLL\\Servicios\\Interfaces\\IClienteServicio.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\BLL\\Servicios\\Interfaces\\IClienteServicio.cs",
+              "RelativeToolTip": "BLL\\Servicios\\Interfaces\\IClienteServicio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:31:29.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Repositorio.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Repositorio\\Repositorio.cs",
+              "RelativeDocumentMoniker": "Data\\Repositorio\\Repositorio.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Repositorio\\Repositorio.cs",
+              "RelativeToolTip": "Data\\Repositorio\\Repositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:27:00.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Models\\DTOs\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "Models\\DTOs\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Models\\DTOs\\ApiResponse.cs",
+              "RelativeToolTip": "Models\\DTOs\\ApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:09:06.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ServicioAplicacionExtension.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\API\\Extensiones\\ServicioAplicacionExtension.cs",
+              "RelativeDocumentMoniker": "API\\Extensiones\\ServicioAplicacionExtension.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\API\\Extensiones\\ServicioAplicacionExtension.cs",
+              "RelativeToolTip": "API\\Extensiones\\ServicioAplicacionExtension.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAgwFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:05:55.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ServicioIdentidadExtension.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\API\\Extensiones\\ServicioIdentidadExtension.cs",
+              "RelativeDocumentMoniker": "API\\Extensiones\\ServicioIdentidadExtension.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\API\\Extensiones\\ServicioIdentidadExtension.cs",
+              "RelativeToolTip": "API\\Extensiones\\ServicioIdentidadExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:06:02.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Models\\Entidades\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Entidades\\Cliente.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Models\\Entidades\\Cliente.cs",
+              "RelativeToolTip": "Models\\Entidades\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:15:41.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Utilidades\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Utilidades\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Utilidades\\MappingProfile.cs",
+              "RelativeToolTip": "Utilidades\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:21:27.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClienteRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Repositorio\\ClienteRepositorio.cs",
+              "RelativeDocumentMoniker": "Data\\Repositorio\\ClienteRepositorio.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Repositorio\\ClienteRepositorio.cs",
+              "RelativeToolTip": "Data\\Repositorio\\ClienteRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:51:13.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PedidoDomiciliario.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Models\\Entidades\\PedidoDomiciliario.cs",
+              "RelativeDocumentMoniker": "Models\\Entidades\\PedidoDomiciliario.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Models\\Entidades\\PedidoDomiciliario.cs",
+              "RelativeToolTip": "Models\\Entidades\\PedidoDomiciliario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:47:00.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T08:33:26.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRepositorioGenerico.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Interfaces\\IRepositorio\\IRepositorioGenerico.cs",
+              "RelativeDocumentMoniker": "Data\\Interfaces\\IRepositorio\\IRepositorioGenerico.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Interfaces\\IRepositorio\\IRepositorioGenerico.cs",
+              "RelativeToolTip": "Data\\Interfaces\\IRepositorio\\IRepositorioGenerico.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:20:25.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UnidadTrabajo.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Repositorio\\UnidadTrabajo.cs",
+              "RelativeDocumentMoniker": "Data\\Repositorio\\UnidadTrabajo.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Repositorio\\UnidadTrabajo.cs",
+              "RelativeToolTip": "Data\\Repositorio\\UnidadTrabajo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:01:26.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUnidadTrabajo.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Interfaces\\IRepositorio\\IUnidadTrabajo.cs",
+              "RelativeDocumentMoniker": "Data\\Interfaces\\IRepositorio\\IUnidadTrabajo.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Interfaces\\IRepositorio\\IUnidadTrabajo.cs",
+              "RelativeToolTip": "Data\\Interfaces\\IRepositorio\\IUnidadTrabajo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:58:53.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IClienteRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Interfaces\\IRepositorio\\IClienteRepositorio.cs",
+              "RelativeDocumentMoniker": "Data\\Interfaces\\IRepositorio\\IClienteRepositorio.cs",
+              "ToolTip": "C:\\Users\\desar\\OneDrive\\Documents\\Repositorio\\Proyecto Foodu\\FooduBackend\\FooduAppBackend\\Data\\Interfaces\\IRepositorio\\IClienteRepositorio.cs",
+              "RelativeToolTip": "Data\\Interfaces\\IRepositorio\\IClienteRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:49:25.852Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
